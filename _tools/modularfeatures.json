@@ -1,0 +1,14 @@
+{
+  "source": "/Volumes/stevenfrio/ModularFeatures Showcase Videos/SCREENSHOTS",
+  "cover": { "group": "Build the Expense Tracker", "image": 1 },
+  "groups": {
+    "DynamicForms Tour": "The whole loop in one pass: the Dashboard, the template library, a look at the builder's field types, filling in a To-Do entry, and finding it again in the Archive.",
+    "Build a Tracker": "A small template from scratch: a Training Log with its own icon, colour and a new Fitness category, plus three fields and a preview before saving.",
+    "Log Entries": "Logging four workouts into the Training Log, then finding them in the Archive under the Fitness category.",
+    "Build the Expense Tracker": "A full template built by hand in the Form Builder: a name, an icon and a colour, then 11 fields, each with its own type and rules. Among them: an amount in pesos, a list of category options, text fields with length limits and helper text, and a receipt photo.",
+    "Log an Expense": "Filling in the Expense Tracker: text, a currency amount, single and multiple choice chips and a note, with a progress bar for the required fields. Saving opens the new entry.",
+    "Dashboard Tour": "The Dashboard read through the Expense Tracker: totals for a chosen period, the split by category and template, last-logged templates, pinned comparisons, and per-field insights such as the total amount and option tallies.",
+    "Compare": "Comparing entries: pick a field to group by, a number to measure, and whether to show the lowest, average, highest or total. Each question is its own page, and any page can be pinned to the Dashboard.",
+    "Upcoming Reminders": "Reminders set on an entry's future dates, listed by when they are due. From the list you can open the entry or cancel the reminder, with undo."
+  }
+}
